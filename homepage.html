@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apex English Academy</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body{
+    background:#f4fbf6;
+}
+
+/* NAVBAR */
+.navbar{
+    background:#065c2e !important;
+}
+
+.navbar a{
+    color:white !important;
+    font-weight:bold;
+}
+
+/* LOGO HEADER */
+.logo-header{
+    background:#0b7a3e;
+    text-align:center;
+    padding:25px 10px;
+    color:white;
+}
+
+.logo-img{
+    width:160px;
+    height:160px;
+    border-radius:50%;
+    object-fit:cover;
+    background:white;
+    padding:10px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* TOP BUTTON SECTION */
+.top-buttons{
+    background:#e9f7ef;
+    padding:20px;
+    text-align:center;
+}
+
+.top-buttons .btn{
+    margin:10px;
+    padding:10px 25px;
+}
+
+/* LIGHT BLUE COURSE CARDS */
+.course-card{
+    background:#e3f2fd;   /* Light Blue */
+    border:none;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.course-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+
+.course-card h5 a,
+.course-card h3 a{
+    color:#0d47a1;
+    font-weight:bold;
+}
+
+/* BUTTON STYLE */
+.btn-main{
+    background:#1db954;
+    color:white;
+    border:none;
+}
+
+footer{
+    background:#065c2e;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+<div class="container">
+
+<a class="navbar-brand" href="index.html">Apex Academy</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="homepage.html">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="registration.html">Register</a></li>
+<li class="nav-item"><a class="nav-link" href="teacher.html">Teacher Details</a></li>
+<li class="nav-item"><a class="nav-link active" href="schedule.html">Schedule</a></li>
+<li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+</ul>
+</div>
+</div>
+</nav>
+
+<!-- LOGO HEADER -->
+<div class="logo-header">
+<img src="IELTS.jpeg" class="logo-img">
+<h2 class="mt-3">Apex English Academy</h2>
+<h5>We Don't Just Teach English — We Build Confidence</h5>
+<p>100% Result-Oriented Training | Expert Guidance | Proven Success Strategy</p>
+<p><strong>We Do Not CHEAT — We Truly TEACH.</strong></p>
+</div>
+
+<!-- BUTTON SECTION -->
+<div class="top-buttons">
+<a href="registration.html" class="btn btn-main">Online Registration</a>
+<a href="schedule.html" class="btn btn-main">View Schedule</a>
+<a href="contact.html" class="btn btn-main">Contact Us</a>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="container mt-5">
+
+<section class="text-center mb-4">
+    <h2>Explore Our Professional English Programs</h2>
+    <p>Choose the right course and start your journey toward international success.</p>
+</section>
+
+<!-- MAIN COURSE -->
+<div class="card course-card p-4 mb-4 text-center">
+<h3>
+<a class="text-decoration-none" data-bs-toggle="collapse" href="#onlineCourse">
+Complete IELTS & PTE Preparation Program
+</a>
+</h3>
+<p>Comprehensive training covering all modules with structured lessons, expert strategies, and weekly mock exams.</p>
+
+<div class="collapse mt-3" id="onlineCourse">
+<div class="card card-body text-start">
+<ul>
+<li>Advanced Listening Techniques</li>
+<li>Strategic Reading Methods</li>
+<li>Task 1 & Task 2 Writing Mastery</li>
+<li>Real-Time Speaking Practice Sessions</li>
+<li>Full-Length Mock Tests</li>
+<li>Performance Evaluation & Feedback</li>
+</ul>
+</div>
+</div>
+</div>
+
+<div class="row g-4">
+
+<!-- IELTS & PTE -->
+<div class="col-md-4">
+<div class="card course-card p-3 text-center">
+<h5>
+<a class="text-decoration-none" data-bs-toggle="collapse" href="#ieltsModule">
+IELTS & PTE Exam Training
+</a>
+</h5>
+<p>Focused preparation for Academic and General modules with score-improving techniques.</p>
+
+<div class="collapse mt-3" id="ieltsModule">
+<div class="card card-body text-start">
+<ul>
+<li>Band Score Improvement Strategies</li>
+<li>Time Management Skills</li>
+<li>Writing Structure Techniques</li>
+<li>Speaking Confidence Development</li>
+</ul>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- SPOKEN ENGLISH -->
+<div class="col-md-4">
+<div class="card course-card p-3 text-center">
+<h5>
+<a class="text-decoration-none" data-bs-toggle="collapse" href="#spokenModule">
+Fluency Development Program
+</a>
+</h5>
+<p>Interactive sessions designed to enhance communication, pronunciation, and public speaking skills.</p>
+
+<div class="collapse mt-3" id="spokenModule">
+<div class="card card-body text-start">
+<ul>
+<li>Daily Conversation Practice</li>
+<li>Accent & Pronunciation Training</li>
+<li>Vocabulary Enhancement</li>
+<li>Confidence Building Activities</li>
+</ul>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- ACADEMIC ENGLISH -->
+<div class="col-md-4">
+<div class="card course-card p-3 text-center">
+<h5>
+<a class="text-decoration-none" data-bs-toggle="collapse" href="#academicModule">
+Academic Writing & Communication Skills
+</a>
+</h5>
+<p>Develop professional writing and formal communication skills required for university and career success.</p>
+
+<div class="collapse mt-3" id="academicModule">
+<div class="card card-body text-start">
+<ul>
+<li>Formal Essay & Report Writing</li>
+<li>Email & Business Communication</li>
+<li>Presentation Skills</li>
+<li>Research-Based Writing Techniques</li>
+</ul>
+</div>
+</div>
+
+</div>
+</div>
+
+</div>
+</div>
+
+<footer>
+© 2026 Apex English Academy | Empowering Students for Global Success
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
